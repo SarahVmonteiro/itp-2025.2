@@ -14,7 +14,7 @@ int main() {
     } else if (media < 4.0) {
         printf("O aluno foi reprovado!\n");
     } else {
-        printf("O aluno precisa tirar %.2f na prova final para ser aprovado.\n", (10-media));
+        printf("O aluno precisa tirar %.2f na prova final para ser aprovado.\n", (10 - media));
     }
     return 0;
 }
